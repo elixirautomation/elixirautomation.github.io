@@ -5,7 +5,7 @@ export const careerRoles: CareerRole[] = [
     id: 'entain-india',
     start: '2023-09',
     company: 'Entain India',
-    title: 'SDET III',
+    title: 'Principal SDET',
     location: 'Pune, Maharashtra',
     current: true,
     summary:
